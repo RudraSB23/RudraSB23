@@ -11,8 +11,6 @@ I build local inference tooling, MCP setups, terminal utilities, and custom engi
 - **[pare](https://github.com/RudraSB23/pare)** — Portable Rust and Tauri desktop runtime for running local LLMs, vision models, and Stable Diffusion straight off a USB drive with zero host trace.
 - **[ascii-vid-render](https://github.com/RudraSB23/ascii-vid-render)** — Rust CLI that plays MP4/FFmpeg videos and live webcam feeds in the terminal in 24-bit ANSI color, with live scaling, DEC synchronized output, and per-cell area averaging.
 - **[fotd-engine](https://github.com/RudraSB23/fotd-engine)** — Custom Python game engine with its own rendering pipeline, powering **Fragments of the Lattice** (a self-playing terminal horror prop).
-- **200M-LLM** — 200M-parameter GPT-style transformer written from scratch in PyTorch.
-- **Hardware-in-the-Loop AI** — Model Context Protocol (MCP) setups over Cloudflare tunnels so cloud LLMs can talk to physical IoT hardware and local services.
 - **[anti-afk](https://github.com/RudraSB23/anti-afk)** — Lightweight Windows utility that simulates mouse and keyboard input with profiles, global hotkeys, and a system tray icon.
 
 ---
